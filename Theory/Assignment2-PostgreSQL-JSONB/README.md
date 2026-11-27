@@ -1,7 +1,7 @@
 # Assignment 2 — PostgreSQL JSONB (runnable files)
 
 The write-up is [`../Assignment 2 PostgreSQL JSONB.md`](../Assignment%202%20PostgreSQL%20JSONB.md),
-with the same content in [`../590012069_assignment2.md`](../590012069_assignment2.md). This folder
+with the same content in [`../590014773_assignment2.md`](../590014773_assignment2.md). This folder
 holds the SQL and the mongosh script that produced every output quoted there.
 
 **Spec:** Backend Development, *Assignment 2 — PostgreSQL as SQL + NoSQL: Working with JSONB*. It
