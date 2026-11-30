@@ -1,8 +1,8 @@
 # Assignment 1 — Notes App (localStorage)
 
 **Lecture:** Unit 1, **L07 LocalStorage, SessionStorage and JSON**, section **12, "Final Task: Build a
-Notes App"**. Assignment 01 says "Follow tutorial and complete task 12". Student: Suryansh Mishra
-(590012069), `smirk-dev`.
+Notes App"**. Assignment 01 says "Follow tutorial and complete task 12". Student: Gurjot Singh
+(590014773), `smirk-dev`.
 
 A notes app written in plain HTML, CSS and JavaScript, with no framework, no build step and no
 server. Every note lives in the browser's `localStorage` under the key `notes`, as a JSON array.
