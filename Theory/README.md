@@ -1,7 +1,7 @@
 # Backend Development: Theory tasks and assignments
 
 Course: Backend Development (CSFS3008P), B.Tech CSE Semester 5, UPES, Dr. Prateek Raj Gautam.
-Student: Suryansh Mishra (590012069), GitHub `smirk-dev`.
+Student: Gurjot Singh (590014773), GitHub `smirk-dev`.
 
 Each folder has its own README covering what was built, how to run it, and a "Checks run" section
 with the actual output.
