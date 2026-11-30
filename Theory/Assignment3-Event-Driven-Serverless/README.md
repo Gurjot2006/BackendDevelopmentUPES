@@ -5,7 +5,7 @@ trigger types, the SMS SQS topology, idempotent consumers, anti-patterns) and **
 Presentation Architecture and Evidence"**, plus the Assignment 3 brief: a 5-7 minute talk on one
 topic, with diagrams, real use cases, 2-4 Q&A and annotated references. Topic No. 9
 is *Event-Driven Serverless: trigger sources, SQS/EventBridge, integration patterns*. Student:
-Suryansh Mishra (590012069), `smirk-dev`.
+Gurjot Singh (590014773), `smirk-dev`.
 
 ```
 Assignment3-Event-Driven-Serverless/
