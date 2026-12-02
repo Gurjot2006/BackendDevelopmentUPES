@@ -1,7 +1,7 @@
 # Theory Task 3 — RESTful APIs with FastAPI
 
 **Lecture:** Unit 1, **L05 RESTful APIs and FastAPI** (Part B Task 1 and the Lab Exercise).
-Student: Suryansh Mishra (590012069), `smirk-dev`.
+Student: Gurjot Singh (590014773), `smirk-dev`.
 
 Two FastAPI apps:
 
