@@ -2,7 +2,7 @@
 
 **Lectures:** Unit 1, **L03** Sections 8–10 (Flask server, Tasks 6–7, Lab Exercise 4) and
 **L04 HTTP Requests, DevTools, curl, Postman, fetch** (Tasks 1–5 and the Lab Exercise).
-Student: Suryansh Mishra (590012069), `smirk-dev`.
+Student: Gurjot Singh (590014773), `smirk-dev`.
 
 The Flask version of the student API, then the same requests sent four ways: the browser's
 Network panel, `curl`, a saved Postman collection, and `fetch()` from a web page.
