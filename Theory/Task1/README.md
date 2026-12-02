@@ -2,7 +2,7 @@
 
 **Lecture:** Unit 1, **L03 Setting Up the Backend Environment** (Section 7, Tasks 1–5, and Lab
 Exercise 3). Course: Backend Development CSFS3008P, B.Tech Sem 5, UPES.
-Student: Suryansh Mishra (590012069), `smirk-dev`.
+Student: Gurjot Singh (590014773), `smirk-dev`.
 
 The first backend server of the course: an Express app that answers with plain text, HTML strings,
 JSON and finally EJS templates, all over the same three-student data set.
