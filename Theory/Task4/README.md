@@ -1,7 +1,7 @@
 # Theory Task 4 — Sessions, Cookies and Query Strings
 
 **Lecture:** Unit 1, **L06 Managing server-side Session, Cookie, and State Management**.
-Student: Suryansh Mishra (590012069), `smirk-dev`.
+Student: Gurjot Singh (590014773), `smirk-dev`.
 
 HTTP forgets every request as soon as it answers it. This Express app shows the three ways L06
 gives for carrying state from one request to the next: a **session** (data kept on the server,
