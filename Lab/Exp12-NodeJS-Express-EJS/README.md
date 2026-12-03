@@ -1,6 +1,6 @@
 # Experiment 12, Parts A–C — Node.js, Express, and EJS Templating
 
-Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Suryansh
+Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Gurjot 
 
 ## What it is
 
