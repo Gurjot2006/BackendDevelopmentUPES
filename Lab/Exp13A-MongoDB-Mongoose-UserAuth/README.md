@@ -1,6 +1,6 @@
 # Experiment 13 A — Express + Mongoose User Registration and Login System
 
-Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Suryansh
+Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Gurjot 
 
 ## What it is
 
