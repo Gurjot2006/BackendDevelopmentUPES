@@ -1,7 +1,7 @@
 # Theory Task 5 — localStorage, sessionStorage and JSON
 
 **Lecture:** Unit 1, **L07 LocalStorage SessionStorage and JSON** (the interactive tutorial,
-sections 1–11). Student: Suryansh Mishra (590012069), `smirk-dev`.
+sections 1–11). Student: Gurjot Singh (590014773), `smirk-dev`.
 
 One static page that turns each L07 exercise into a control you can click. It covers the four
 core methods plus `key(i)` and `length` for both storage areas, the "[object Object]" problem,
