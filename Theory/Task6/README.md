@@ -1,7 +1,7 @@
 # Theory Task 6 — Server-Side Rendering and Templating Engines
 
 **Lecture:** Unit 1, **L08 Server-Side Rendering and Templating Engines** (Parts B, C and D and all
-five Lab Exercises). Student: Suryansh Mishra (590012069), `smirk-dev`.
+five Lab Exercises). Student: Gurjot Singh (590014773), `smirk-dev`.
 
 The same pages built twice, once with **Express + EJS** and once with **FastAPI + Jinja2**, so the
 two template languages can be compared side by side. In both, the server sends finished HTML and the
