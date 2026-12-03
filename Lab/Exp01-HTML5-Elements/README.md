@@ -1,6 +1,6 @@
 # Experiment 1 — Create a web page with all possible elements of HTML5
 
-Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Suryansh
+Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Gurjot 
 
 ## What it is
 
