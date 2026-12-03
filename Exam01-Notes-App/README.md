@@ -1,7 +1,7 @@
 # Exam 01 — My Notes
 
 **Backend Development Lab Examination** · CSFS3008P · B.Tech Full Stack, Semester 5 · UPES
-Student: Suryansh Mishra (`smirk-dev`) · Instructor: Dr. Prateek Raj Gautam
+Student: Gurjot Singh (`smirk-dev`) · Instructor: Dr. Prateek Raj Gautam
 
 A **Notes Management Application** — add, view, edit and delete notes stored in MongoDB,
 rendered entirely on the server with EJS.
