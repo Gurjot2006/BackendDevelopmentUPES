@@ -1,6 +1,6 @@
 # Experiment 12 B (Optional) — State Management: Sessions and Cookies
 
-Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Suryansh
+Backend Development (CSFS3008P) · B.Tech Full Stack, Semester 5 · Gurjot 
 
 ## What it is
 
